@@ -14,7 +14,6 @@ To write a Python program to convert the number **16** into its **binary represe
 
 
 ## Output
-<img width="152" height="42" alt="image" src="https://github.com/user-attachments/assets/ed4c6f6b-c3a1-4dbe-9cb8-35fb0a0a68d5" />
-
+<img width="108" height="57" alt="image" src="https://github.com/user-attachments/assets/fa0e155c-ea36-4eac-bd18-c146f0c02dbd" />
 
 ## Result
